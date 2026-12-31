@@ -1,0 +1,361 @@
+model,manufacturer,category,battery_type,battery_kwh,range_km,price_usd,units_sold,year,country,customer_rating,fast_charge_min
+Tesla Sedan V1,Tesla,Sedan,NMC,46.1,316,43024,38704,2021,USA,3.6,52
+Tesla Sedan V1,Tesla,Sedan,NMC,46.1,316,43024,43008,2022,USA,3.6,19
+Tesla Sedan V1,Tesla,Sedan,NMC,46.1,316,43024,49419,2023,USA,3.6,56
+Tesla Sedan V1,Tesla,Sedan,NMC,46.1,314,43024,59626,2024,USA,3.6,59
+Tesla Sedan V1,Tesla,Sedan,NMC,46.1,336,43024,78038,2025,USA,3.6,46
+Tesla Sedan V2,Tesla,Sedan,NMC,81.4,568,25425,22797,2021,Germany,4.0,66
+Tesla Sedan V2,Tesla,Sedan,NMC,81.4,572,25425,26694,2022,Germany,4.0,24
+Tesla Sedan V2,Tesla,Sedan,NMC,81.4,573,25425,35363,2023,Germany,4.0,34
+Tesla Sedan V2,Tesla,Sedan,NMC,81.4,599,25425,48381,2024,Germany,4.0,52
+Tesla Sedan V2,Tesla,Sedan,NMC,81.4,559,25425,62215,2025,Germany,4.0,23
+Tesla Sedan V3,Tesla,Sedan,NMC,82.3,562,65535,53887,2021,Germany,3.7,67
+Tesla Sedan V3,Tesla,Sedan,NMC,82.3,575,65535,54803,2022,Germany,3.7,32
+Tesla Sedan V3,Tesla,Sedan,NMC,82.3,609,65535,73753,2023,Germany,3.7,47
+Tesla Sedan V3,Tesla,Sedan,NMC,82.3,596,65535,89550,2024,Germany,3.7,41
+Tesla Sedan V3,Tesla,Sedan,NMC,82.3,579,65535,119681,2025,Germany,3.7,62
+Tesla SUV V1,Tesla,SUV,Sodium-Ion,85.4,405,40431,69833,2021,Germany,3.8,58
+Tesla SUV V1,Tesla,SUV,Sodium-Ion,85.4,414,40431,83815,2022,Germany,3.8,38
+Tesla SUV V1,Tesla,SUV,Sodium-Ion,85.4,420,40431,120889,2023,Germany,3.8,32
+Tesla SUV V1,Tesla,SUV,Sodium-Ion,85.4,420,40431,148672,2024,Germany,3.8,43
+Tesla SUV V1,Tesla,SUV,Sodium-Ion,85.4,397,40431,151764,2025,Germany,3.8,54
+Tesla SUV V2,Tesla,SUV,NCA,62.0,373,83435,52534,2021,Germany,4.1,53
+Tesla SUV V2,Tesla,SUV,NCA,62.0,383,83435,74505,2022,Germany,4.1,45
+Tesla SUV V2,Tesla,SUV,NCA,62.0,397,83435,82071,2023,Germany,4.1,32
+Tesla SUV V2,Tesla,SUV,NCA,62.0,401,83435,92040,2024,Germany,4.1,49
+Tesla SUV V2,Tesla,SUV,NCA,62.0,366,83435,108842,2025,Germany,4.1,25
+Tesla SUV V3,Tesla,SUV,LFP,51.2,275,73333,82375,2021,USA,4.0,34
+Tesla SUV V3,Tesla,SUV,LFP,51.2,285,73333,112452,2022,USA,4.0,18
+Tesla SUV V3,Tesla,SUV,LFP,51.2,277,73333,109478,2023,USA,4.0,74
+Tesla SUV V3,Tesla,SUV,LFP,51.2,273,73333,140463,2024,USA,4.0,59
+Tesla SUV V3,Tesla,SUV,LFP,51.2,268,73333,172839,2025,USA,4.0,28
+Tesla Truck V1,Tesla,Truck,NMC,579.2,548,268659,1991,2021,Germany,4.5,58
+Tesla Truck V1,Tesla,Truck,NMC,579.2,536,268659,2868,2022,Germany,4.5,56
+Tesla Truck V1,Tesla,Truck,NMC,579.2,531,268659,3232,2023,Germany,4.5,28
+Tesla Truck V1,Tesla,Truck,NMC,579.2,549,268659,4441,2024,Germany,4.5,51
+Tesla Truck V1,Tesla,Truck,NMC,579.2,570,268659,5148,2025,Germany,4.5,49
+Tesla Truck V2,Tesla,Truck,LFP,568.1,473,298016,6845,2021,China,3.8,23
+Tesla Truck V2,Tesla,Truck,LFP,568.1,466,298016,8151,2022,China,3.8,22
+Tesla Truck V2,Tesla,Truck,LFP,568.1,509,298016,10084,2023,China,3.8,26
+Tesla Truck V2,Tesla,Truck,LFP,568.1,468,298016,12092,2024,China,3.8,53
+Tesla Truck V2,Tesla,Truck,LFP,568.1,469,298016,14986,2025,China,3.8,56
+Tesla Truck V3,Tesla,Truck,NMC,245.3,237,221373,6096,2021,Germany,4.4,60
+Tesla Truck V3,Tesla,Truck,NMC,245.3,235,221373,7528,2022,Germany,4.4,51
+Tesla Truck V3,Tesla,Truck,NMC,245.3,231,221373,8650,2023,Germany,4.4,22
+Tesla Truck V3,Tesla,Truck,NMC,245.3,228,221373,11719,2024,Germany,4.4,32
+Tesla Truck V3,Tesla,Truck,NMC,245.3,234,221373,11869,2025,Germany,4.4,63
+BYD Hatchback V1,BYD,Hatchback,NMC,33.0,236,11029,62345,2021,Thailand,3.5,31
+BYD Hatchback V1,BYD,Hatchback,NMC,33.0,244,11029,77242,2022,Thailand,3.5,74
+BYD Hatchback V1,BYD,Hatchback,NMC,33.0,244,11029,87593,2023,Thailand,3.5,68
+BYD Hatchback V1,BYD,Hatchback,NMC,33.0,242,11029,104743,2024,Thailand,3.5,24
+BYD Hatchback V1,BYD,Hatchback,NMC,33.0,233,11029,128732,2025,Thailand,3.5,45
+BYD Hatchback V2,BYD,Hatchback,NMC,55.2,415,11775,51379,2021,China,3.5,24
+BYD Hatchback V2,BYD,Hatchback,NMC,55.2,396,11775,52154,2022,China,3.5,46
+BYD Hatchback V2,BYD,Hatchback,NMC,55.2,391,11775,63486,2023,China,3.5,47
+BYD Hatchback V2,BYD,Hatchback,NMC,55.2,396,11775,96446,2024,China,3.5,46
+BYD Hatchback V2,BYD,Hatchback,NMC,55.2,418,11775,115556,2025,China,3.5,24
+BYD Hatchback V3,BYD,Hatchback,LFP,60.0,398,10483,8329,2021,China,3.6,43
+BYD Hatchback V3,BYD,Hatchback,LFP,60.0,415,10483,9998,2022,China,3.6,18
+BYD Hatchback V3,BYD,Hatchback,LFP,60.0,418,10483,12607,2023,China,3.6,68
+BYD Hatchback V3,BYD,Hatchback,LFP,60.0,410,10483,15480,2024,China,3.6,62
+BYD Hatchback V3,BYD,Hatchback,LFP,60.0,417,10483,23186,2025,China,3.6,53
+BYD Sedan V1,BYD,Sedan,NMC,66.9,481,37445,43433,2021,China,4.9,65
+BYD Sedan V1,BYD,Sedan,NMC,66.9,469,37445,45264,2022,China,4.9,48
+BYD Sedan V1,BYD,Sedan,NMC,66.9,478,37445,70593,2023,China,4.9,28
+BYD Sedan V1,BYD,Sedan,NMC,66.9,456,37445,78065,2024,China,4.9,72
+BYD Sedan V1,BYD,Sedan,NMC,66.9,463,37445,97725,2025,China,4.9,61
+BYD Sedan V2,BYD,Sedan,NCA,63.2,469,62334,37181,2021,China,4.3,51
+BYD Sedan V2,BYD,Sedan,NCA,63.2,464,62334,41075,2022,China,4.3,60
+BYD Sedan V2,BYD,Sedan,NCA,63.2,483,62334,49754,2023,China,4.3,43
+BYD Sedan V2,BYD,Sedan,NCA,63.2,455,62334,68738,2024,China,4.3,47
+BYD Sedan V2,BYD,Sedan,NCA,63.2,464,62334,86424,2025,China,4.3,22
+BYD Sedan V3,BYD,Sedan,LFP,73.0,472,61896,15218,2021,China,4.2,40
+BYD Sedan V3,BYD,Sedan,LFP,73.0,490,61896,23241,2022,China,4.2,41
+BYD Sedan V3,BYD,Sedan,LFP,73.0,461,61896,24985,2023,China,4.2,52
+BYD Sedan V3,BYD,Sedan,LFP,73.0,481,61896,32099,2024,China,4.2,69
+BYD Sedan V3,BYD,Sedan,LFP,73.0,479,61896,32296,2025,China,4.2,70
+BYD SUV V1,BYD,SUV,NMC,105.2,594,31577,22962,2021,Thailand,3.6,35
+BYD SUV V1,BYD,SUV,NMC,105.2,605,31577,25180,2022,Thailand,3.6,39
+BYD SUV V1,BYD,SUV,NMC,105.2,600,31577,34994,2023,Thailand,3.6,34
+BYD SUV V1,BYD,SUV,NMC,105.2,619,31577,37976,2024,Thailand,3.6,72
+BYD SUV V1,BYD,SUV,NMC,105.2,591,31577,52086,2025,Thailand,3.6,71
+BYD SUV V2,BYD,SUV,LFP,40.2,213,35146,93968,2021,Thailand,3.6,53
+BYD SUV V2,BYD,SUV,LFP,40.2,203,35146,94219,2022,Thailand,3.6,74
+BYD SUV V2,BYD,SUV,LFP,40.2,218,35146,117864,2023,Thailand,3.6,20
+BYD SUV V2,BYD,SUV,LFP,40.2,221,35146,164693,2024,Thailand,3.6,27
+BYD SUV V2,BYD,SUV,LFP,40.2,212,35146,169122,2025,Thailand,3.6,41
+BYD SUV V3,BYD,SUV,NCA,95.7,599,23229,49620,2021,China,4.4,53
+BYD SUV V3,BYD,SUV,NCA,95.7,612,23229,61537,2022,China,4.4,57
+BYD SUV V3,BYD,SUV,NCA,95.7,604,23229,87111,2023,China,4.4,33
+BYD SUV V3,BYD,SUV,NCA,95.7,611,23229,107702,2024,China,4.4,69
+BYD SUV V3,BYD,SUV,NCA,95.7,570,23229,111946,2025,China,4.4,29
+BYD Bus V1,BYD,Bus,NMC,283.0,306,395856,2987,2021,China,3.8,73
+BYD Bus V1,BYD,Bus,NMC,283.0,283,395856,4093,2022,China,3.8,30
+BYD Bus V1,BYD,Bus,NMC,283.0,307,395856,4978,2023,China,3.8,37
+BYD Bus V1,BYD,Bus,NMC,283.0,307,395856,6831,2024,China,3.8,32
+BYD Bus V1,BYD,Bus,NMC,283.0,283,395856,6809,2025,China,3.8,39
+BYD Bus V2,BYD,Bus,LFP,217.4,214,326341,1460,2021,Thailand,4.4,19
+BYD Bus V2,BYD,Bus,LFP,217.4,199,326341,2141,2022,Thailand,4.4,29
+BYD Bus V2,BYD,Bus,LFP,217.4,208,326341,2621,2023,Thailand,4.4,20
+BYD Bus V2,BYD,Bus,LFP,217.4,198,326341,2738,2024,Thailand,4.4,64
+BYD Bus V2,BYD,Bus,LFP,217.4,212,326341,3342,2025,Thailand,4.4,50
+BYD Bus V3,BYD,Bus,LFP,424.9,384,279656,1289,2021,China,4.5,52
+BYD Bus V3,BYD,Bus,LFP,424.9,411,279656,1579,2022,China,4.5,65
+BYD Bus V3,BYD,Bus,LFP,424.9,411,279656,1632,2023,China,4.5,22
+BYD Bus V3,BYD,Bus,LFP,424.9,422,279656,2338,2024,China,4.5,57
+BYD Bus V3,BYD,Bus,LFP,424.9,396,279656,2796,2025,China,4.5,64
+BYD Truck V1,BYD,Truck,Sodium-Ion,378.2,283,254821,3060,2021,Thailand,4.0,44
+BYD Truck V1,BYD,Truck,Sodium-Ion,378.2,294,254821,4051,2022,Thailand,4.0,65
+BYD Truck V1,BYD,Truck,Sodium-Ion,378.2,301,254821,5305,2023,Thailand,4.0,37
+BYD Truck V1,BYD,Truck,Sodium-Ion,378.2,287,254821,6882,2024,Thailand,4.0,37
+BYD Truck V1,BYD,Truck,Sodium-Ion,378.2,283,254821,7471,2025,Thailand,4.0,55
+BYD Truck V2,BYD,Truck,NMC,295.0,287,195811,4235,2021,China,4.2,65
+BYD Truck V2,BYD,Truck,NMC,295.0,270,195811,3975,2022,China,4.2,50
+BYD Truck V2,BYD,Truck,NMC,295.0,283,195811,5738,2023,China,4.2,23
+BYD Truck V2,BYD,Truck,NMC,295.0,288,195811,7268,2024,China,4.2,61
+BYD Truck V2,BYD,Truck,NMC,295.0,273,195811,9004,2025,China,4.2,27
+BYD Truck V3,BYD,Truck,LFP,260.2,231,204554,5223,2021,China,4.1,63
+BYD Truck V3,BYD,Truck,LFP,260.2,227,204554,6220,2022,China,4.1,33
+BYD Truck V3,BYD,Truck,LFP,260.2,215,204554,8029,2023,China,4.1,75
+BYD Truck V3,BYD,Truck,LFP,260.2,228,204554,10025,2024,China,4.1,24
+BYD Truck V3,BYD,Truck,LFP,260.2,229,204554,10359,2025,China,4.1,69
+Tata Motors Hatchback V1,Tata Motors,Hatchback,Sodium-Ion,43.1,247,11645,35182,2021,India,4.8,47
+Tata Motors Hatchback V1,Tata Motors,Hatchback,Sodium-Ion,43.1,261,11645,55285,2022,India,4.8,56
+Tata Motors Hatchback V1,Tata Motors,Hatchback,Sodium-Ion,43.1,252,11645,63342,2023,India,4.8,46
+Tata Motors Hatchback V1,Tata Motors,Hatchback,Sodium-Ion,43.1,259,11645,76502,2024,India,4.8,50
+Tata Motors Hatchback V1,Tata Motors,Hatchback,Sodium-Ion,43.1,255,11645,98261,2025,India,4.8,46
+Tata Motors Hatchback V2,Tata Motors,Hatchback,NCA,51.0,406,25554,30324,2021,India,4.5,67
+Tata Motors Hatchback V2,Tata Motors,Hatchback,NCA,51.0,394,25554,41151,2022,India,4.5,35
+Tata Motors Hatchback V2,Tata Motors,Hatchback,NCA,51.0,390,25554,51464,2023,India,4.5,33
+Tata Motors Hatchback V2,Tata Motors,Hatchback,NCA,51.0,384,25554,55815,2024,India,4.5,52
+Tata Motors Hatchback V2,Tata Motors,Hatchback,NCA,51.0,376,25554,64447,2025,India,4.5,42
+Tata Motors Hatchback V3,Tata Motors,Hatchback,NMC,49.7,364,12104,26224,2021,India,3.9,71
+Tata Motors Hatchback V3,Tata Motors,Hatchback,NMC,49.7,362,12104,41302,2022,India,3.9,55
+Tata Motors Hatchback V3,Tata Motors,Hatchback,NMC,49.7,382,12104,38455,2023,India,3.9,74
+Tata Motors Hatchback V3,Tata Motors,Hatchback,NMC,49.7,375,12104,52850,2024,India,3.9,18
+Tata Motors Hatchback V3,Tata Motors,Hatchback,NMC,49.7,381,12104,62836,2025,India,3.9,42
+Tata Motors Sedan V1,Tata Motors,Sedan,NCA,87.9,643,52460,74224,2021,India,4.1,42
+Tata Motors Sedan V1,Tata Motors,Sedan,NCA,87.9,647,52460,95833,2022,India,4.1,43
+Tata Motors Sedan V1,Tata Motors,Sedan,NCA,87.9,672,52460,122287,2023,India,4.1,26
+Tata Motors Sedan V1,Tata Motors,Sedan,NCA,87.9,689,52460,136748,2024,India,4.1,43
+Tata Motors Sedan V1,Tata Motors,Sedan,NCA,87.9,664,52460,173218,2025,India,4.1,23
+Tata Motors Sedan V2,Tata Motors,Sedan,NMC,51.1,359,55257,27441,2021,India,3.8,39
+Tata Motors Sedan V2,Tata Motors,Sedan,NMC,51.1,374,55257,32708,2022,India,3.8,66
+Tata Motors Sedan V2,Tata Motors,Sedan,NMC,51.1,381,55257,40431,2023,India,3.8,71
+Tata Motors Sedan V2,Tata Motors,Sedan,NMC,51.1,350,55257,43232,2024,India,3.8,52
+Tata Motors Sedan V2,Tata Motors,Sedan,NMC,51.1,349,55257,69984,2025,India,3.8,32
+Tata Motors Sedan V3,Tata Motors,Sedan,NMC,80.2,555,67713,7941,2021,India,4.8,27
+Tata Motors Sedan V3,Tata Motors,Sedan,NMC,80.2,558,67713,11227,2022,India,4.8,25
+Tata Motors Sedan V3,Tata Motors,Sedan,NMC,80.2,576,67713,12638,2023,India,4.8,62
+Tata Motors Sedan V3,Tata Motors,Sedan,NMC,80.2,559,67713,16181,2024,India,4.8,56
+Tata Motors Sedan V3,Tata Motors,Sedan,NMC,80.2,579,67713,22078,2025,India,4.8,25
+Tata Motors SUV V1,Tata Motors,SUV,NCA,51.5,320,58768,21514,2021,India,4.8,42
+Tata Motors SUV V1,Tata Motors,SUV,NCA,51.5,314,58768,24893,2022,India,4.8,22
+Tata Motors SUV V1,Tata Motors,SUV,NCA,51.5,320,58768,31359,2023,India,4.8,33
+Tata Motors SUV V1,Tata Motors,SUV,NCA,51.5,305,58768,37651,2024,India,4.8,72
+Tata Motors SUV V1,Tata Motors,SUV,NCA,51.5,323,58768,46356,2025,India,4.8,68
+Tata Motors SUV V2,Tata Motors,SUV,Solid-State,94.8,635,63508,78139,2021,India,4.4,18
+Tata Motors SUV V2,Tata Motors,SUV,Solid-State,94.8,687,63508,100117,2022,India,4.4,24
+Tata Motors SUV V2,Tata Motors,SUV,Solid-State,94.8,659,63508,106768,2023,India,4.4,75
+Tata Motors SUV V2,Tata Motors,SUV,Solid-State,94.8,685,63508,144325,2024,India,4.4,45
+Tata Motors SUV V2,Tata Motors,SUV,Solid-State,94.8,642,63508,166848,2025,India,4.4,59
+Tata Motors SUV V3,Tata Motors,SUV,LFP,96.6,531,88539,109488,2021,India,4.1,38
+Tata Motors SUV V3,Tata Motors,SUV,LFP,96.6,532,88539,142866,2022,India,4.1,23
+Tata Motors SUV V3,Tata Motors,SUV,LFP,96.6,503,88539,156223,2023,India,4.1,66
+Tata Motors SUV V3,Tata Motors,SUV,LFP,96.6,512,88539,199851,2024,India,4.1,42
+Tata Motors SUV V3,Tata Motors,SUV,LFP,96.6,506,88539,235603,2025,India,4.1,38
+Tata Motors Bus V1,Tata Motors,Bus,LFP,253.0,245,315451,1394,2021,India,4.7,18
+Tata Motors Bus V1,Tata Motors,Bus,LFP,253.0,241,315451,1654,2022,India,4.7,33
+Tata Motors Bus V1,Tata Motors,Bus,LFP,253.0,246,315451,2216,2023,India,4.7,66
+Tata Motors Bus V1,Tata Motors,Bus,LFP,253.0,234,315451,2693,2024,India,4.7,63
+Tata Motors Bus V1,Tata Motors,Bus,LFP,253.0,240,315451,3601,2025,India,4.7,23
+Tata Motors Bus V2,Tata Motors,Bus,LFP,301.1,287,307561,1324,2021,India,4.1,65
+Tata Motors Bus V2,Tata Motors,Bus,LFP,301.1,287,307561,1578,2022,India,4.1,47
+Tata Motors Bus V2,Tata Motors,Bus,LFP,301.1,279,307561,1865,2023,India,4.1,25
+Tata Motors Bus V2,Tata Motors,Bus,LFP,301.1,292,307561,2323,2024,India,4.1,65
+Tata Motors Bus V2,Tata Motors,Bus,LFP,301.1,287,307561,3235,2025,India,4.1,29
+Tata Motors Bus V3,Tata Motors,Bus,LFP,384.7,378,324965,2880,2021,India,4.9,41
+Tata Motors Bus V3,Tata Motors,Bus,LFP,384.7,354,324965,3196,2022,India,4.9,52
+Tata Motors Bus V3,Tata Motors,Bus,LFP,384.7,352,324965,3943,2023,India,4.9,21
+Tata Motors Bus V3,Tata Motors,Bus,LFP,384.7,367,324965,5899,2024,India,4.9,26
+Tata Motors Bus V3,Tata Motors,Bus,LFP,384.7,371,324965,7310,2025,India,4.9,24
+Tata Motors Truck V1,Tata Motors,Truck,NCA,408.3,423,203049,3722,2021,India,3.9,73
+Tata Motors Truck V1,Tata Motors,Truck,NCA,408.3,403,203049,5380,2022,India,3.9,43
+Tata Motors Truck V1,Tata Motors,Truck,NCA,408.3,404,203049,6123,2023,India,3.9,61
+Tata Motors Truck V1,Tata Motors,Truck,NCA,408.3,386,203049,6533,2024,India,3.9,54
+Tata Motors Truck V1,Tata Motors,Truck,NCA,408.3,422,203049,7799,2025,India,3.9,33
+Tata Motors Truck V2,Tata Motors,Truck,LFP,494.0,417,238942,5594,2021,India,4.6,37
+Tata Motors Truck V2,Tata Motors,Truck,LFP,494.0,438,238942,6973,2022,India,4.6,37
+Tata Motors Truck V2,Tata Motors,Truck,LFP,494.0,425,238942,6438,2023,India,4.6,65
+Tata Motors Truck V2,Tata Motors,Truck,LFP,494.0,405,238942,9762,2024,India,4.6,58
+Tata Motors Truck V2,Tata Motors,Truck,LFP,494.0,410,238942,11570,2025,India,4.6,28
+Tata Motors Truck V3,Tata Motors,Truck,LFP,398.4,344,121034,113,2021,India,4.1,32
+Tata Motors Truck V3,Tata Motors,Truck,LFP,398.4,333,121034,138,2022,India,4.1,73
+Tata Motors Truck V3,Tata Motors,Truck,LFP,398.4,339,121034,190,2023,India,4.1,34
+Tata Motors Truck V3,Tata Motors,Truck,LFP,398.4,350,121034,228,2024,India,4.1,60
+Tata Motors Truck V3,Tata Motors,Truck,LFP,398.4,351,121034,244,2025,India,4.1,25
+Mahindra SUV V1,Mahindra,SUV,NMC,85.3,485,52816,106806,2021,India,3.5,65
+Mahindra SUV V1,Mahindra,SUV,NMC,85.3,518,52816,155758,2022,India,3.5,46
+Mahindra SUV V1,Mahindra,SUV,NMC,85.3,483,52816,178257,2023,India,3.5,62
+Mahindra SUV V1,Mahindra,SUV,NMC,85.3,497,52816,191760,2024,India,3.5,52
+Mahindra SUV V1,Mahindra,SUV,NMC,85.3,501,52816,219498,2025,India,3.5,20
+Mahindra SUV V2,Mahindra,SUV,NCA,91.4,573,50816,9297,2021,India,3.7,55
+Mahindra SUV V2,Mahindra,SUV,NCA,91.4,588,50816,11770,2022,India,3.7,61
+Mahindra SUV V2,Mahindra,SUV,NCA,91.4,581,50816,12773,2023,India,3.7,66
+Mahindra SUV V2,Mahindra,SUV,NCA,91.4,577,50816,15100,2024,India,3.7,59
+Mahindra SUV V2,Mahindra,SUV,NCA,91.4,560,50816,17350,2025,India,3.7,55
+Mahindra SUV V3,Mahindra,SUV,NMC,97.0,560,29959,58704,2021,India,4.0,28
+Mahindra SUV V3,Mahindra,SUV,NMC,97.0,561,29959,85979,2022,India,4.0,36
+Mahindra SUV V3,Mahindra,SUV,NMC,97.0,580,29959,96174,2023,India,4.0,66
+Mahindra SUV V3,Mahindra,SUV,NMC,97.0,573,29959,119305,2024,India,4.0,38
+Mahindra SUV V3,Mahindra,SUV,NMC,97.0,556,29959,130551,2025,India,4.0,67
+Hyundai Hatchback V1,Hyundai,Hatchback,NMC,43.0,306,10037,44188,2021,India,4.0,66
+Hyundai Hatchback V1,Hyundai,Hatchback,NMC,43.0,316,10037,55264,2022,India,4.0,21
+Hyundai Hatchback V1,Hyundai,Hatchback,NMC,43.0,307,10037,69628,2023,India,4.0,36
+Hyundai Hatchback V1,Hyundai,Hatchback,NMC,43.0,314,10037,88689,2024,India,4.0,25
+Hyundai Hatchback V1,Hyundai,Hatchback,NMC,43.0,301,10037,106111,2025,India,4.0,69
+Hyundai Hatchback V2,Hyundai,Hatchback,LFP,30.5,213,28049,4379,2021,India,3.5,47
+Hyundai Hatchback V2,Hyundai,Hatchback,LFP,30.5,212,28049,4964,2022,India,3.5,27
+Hyundai Hatchback V2,Hyundai,Hatchback,LFP,30.5,203,28049,6176,2023,India,3.5,50
+Hyundai Hatchback V2,Hyundai,Hatchback,LFP,30.5,207,28049,6895,2024,India,3.5,48
+Hyundai Hatchback V2,Hyundai,Hatchback,LFP,30.5,213,28049,7967,2025,India,3.5,53
+Hyundai Hatchback V3,Hyundai,Hatchback,LFP,31.7,206,29640,39467,2021,South Korea,4.7,44
+Hyundai Hatchback V3,Hyundai,Hatchback,LFP,31.7,207,29640,48119,2022,South Korea,4.7,35
+Hyundai Hatchback V3,Hyundai,Hatchback,LFP,31.7,218,29640,50520,2023,South Korea,4.7,37
+Hyundai Hatchback V3,Hyundai,Hatchback,LFP,31.7,218,29640,67511,2024,South Korea,4.7,60
+Hyundai Hatchback V3,Hyundai,Hatchback,LFP,31.7,211,29640,71955,2025,South Korea,4.7,52
+Hyundai Sedan V1,Hyundai,Sedan,NMC,60.0,421,74995,68201,2021,India,4.1,62
+Hyundai Sedan V1,Hyundai,Sedan,NMC,60.0,417,74995,88556,2022,India,4.1,72
+Hyundai Sedan V1,Hyundai,Sedan,NMC,60.0,440,74995,96640,2023,India,4.1,65
+Hyundai Sedan V1,Hyundai,Sedan,NMC,60.0,427,74995,153545,2024,India,4.1,42
+Hyundai Sedan V1,Hyundai,Sedan,NMC,60.0,424,74995,174839,2025,India,4.1,70
+Hyundai Sedan V2,Hyundai,Sedan,NMC,51.8,384,27426,20179,2021,India,4.7,51
+Hyundai Sedan V2,Hyundai,Sedan,NMC,51.8,385,27426,21423,2022,India,4.7,27
+Hyundai Sedan V2,Hyundai,Sedan,NMC,51.8,367,27426,32002,2023,India,4.7,27
+Hyundai Sedan V2,Hyundai,Sedan,NMC,51.8,354,27426,40461,2024,India,4.7,34
+Hyundai Sedan V2,Hyundai,Sedan,NMC,51.8,364,27426,48150,2025,India,4.7,59
+Hyundai Sedan V3,Hyundai,Sedan,LFP,59.8,391,69194,82536,2021,India,4.8,49
+Hyundai Sedan V3,Hyundai,Sedan,LFP,59.8,401,69194,77649,2022,India,4.8,22
+Hyundai Sedan V3,Hyundai,Sedan,LFP,59.8,376,69194,116144,2023,India,4.8,36
+Hyundai Sedan V3,Hyundai,Sedan,LFP,59.8,406,69194,144207,2024,India,4.8,45
+Hyundai Sedan V3,Hyundai,Sedan,LFP,59.8,405,69194,176601,2025,India,4.8,63
+Hyundai SUV V1,Hyundai,SUV,NCA,71.1,419,57251,8421,2021,South Korea,3.9,45
+Hyundai SUV V1,Hyundai,SUV,NCA,71.1,422,57251,10829,2022,South Korea,3.9,54
+Hyundai SUV V1,Hyundai,SUV,NCA,71.1,446,57251,11833,2023,South Korea,3.9,29
+Hyundai SUV V1,Hyundai,SUV,NCA,71.1,420,57251,17745,2024,South Korea,3.9,57
+Hyundai SUV V1,Hyundai,SUV,NCA,71.1,446,57251,19468,2025,South Korea,3.9,55
+Hyundai SUV V2,Hyundai,SUV,LFP,72.3,400,51289,64556,2021,India,4.4,36
+Hyundai SUV V2,Hyundai,SUV,LFP,72.3,391,51289,71422,2022,India,4.4,46
+Hyundai SUV V2,Hyundai,SUV,LFP,72.3,402,51289,111302,2023,India,4.4,37
+Hyundai SUV V2,Hyundai,SUV,LFP,72.3,390,51289,115769,2024,India,4.4,34
+Hyundai SUV V2,Hyundai,SUV,LFP,72.3,383,51289,135940,2025,India,4.4,42
+Hyundai SUV V3,Hyundai,SUV,NCA,47.5,307,67986,75051,2021,India,4.3,71
+Hyundai SUV V3,Hyundai,SUV,NCA,47.5,297,67986,90955,2022,India,4.3,54
+Hyundai SUV V3,Hyundai,SUV,NCA,47.5,303,67986,128954,2023,India,4.3,21
+Hyundai SUV V3,Hyundai,SUV,NCA,47.5,305,67986,155880,2024,India,4.3,71
+Hyundai SUV V3,Hyundai,SUV,NCA,47.5,304,67986,165782,2025,India,4.3,69
+Volkswagen Hatchback V1,Volkswagen,Hatchback,LFP,53.1,359,17176,47685,2021,Germany,4.3,60
+Volkswagen Hatchback V1,Volkswagen,Hatchback,LFP,53.1,360,17176,48614,2022,Germany,4.3,24
+Volkswagen Hatchback V1,Volkswagen,Hatchback,LFP,53.1,367,17176,69485,2023,Germany,4.3,37
+Volkswagen Hatchback V1,Volkswagen,Hatchback,LFP,53.1,363,17176,69838,2024,Germany,4.3,41
+Volkswagen Hatchback V1,Volkswagen,Hatchback,LFP,53.1,361,17176,86890,2025,Germany,4.3,36
+Volkswagen Hatchback V2,Volkswagen,Hatchback,LFP,39.5,274,16579,12817,2021,China,4.2,34
+Volkswagen Hatchback V2,Volkswagen,Hatchback,LFP,39.5,274,16579,16122,2022,China,4.2,69
+Volkswagen Hatchback V2,Volkswagen,Hatchback,LFP,39.5,257,16579,19285,2023,China,4.2,69
+Volkswagen Hatchback V2,Volkswagen,Hatchback,LFP,39.5,253,16579,24115,2024,China,4.2,27
+Volkswagen Hatchback V2,Volkswagen,Hatchback,LFP,39.5,269,16579,23707,2025,China,4.2,61
+Volkswagen Hatchback V3,Volkswagen,Hatchback,NMC,59.3,415,28262,27267,2021,Germany,4.6,47
+Volkswagen Hatchback V3,Volkswagen,Hatchback,NMC,59.3,430,28262,35363,2022,Germany,4.6,34
+Volkswagen Hatchback V3,Volkswagen,Hatchback,NMC,59.3,440,28262,44027,2023,Germany,4.6,41
+Volkswagen Hatchback V3,Volkswagen,Hatchback,NMC,59.3,419,28262,45064,2024,Germany,4.6,19
+Volkswagen Hatchback V3,Volkswagen,Hatchback,NMC,59.3,441,28262,67694,2025,Germany,4.6,38
+Volkswagen Sedan V1,Volkswagen,Sedan,Sodium-Ion,55.0,312,29142,84882,2021,China,4.8,26
+Volkswagen Sedan V1,Volkswagen,Sedan,Sodium-Ion,55.0,303,29142,91701,2022,China,4.8,49
+Volkswagen Sedan V1,Volkswagen,Sedan,Sodium-Ion,55.0,306,29142,119576,2023,China,4.8,52
+Volkswagen Sedan V1,Volkswagen,Sedan,Sodium-Ion,55.0,306,29142,156289,2024,China,4.8,60
+Volkswagen Sedan V1,Volkswagen,Sedan,Sodium-Ion,55.0,332,29142,204759,2025,China,4.8,52
+Volkswagen Sedan V2,Volkswagen,Sedan,NMC,78.4,566,35126,66068,2021,Germany,4.7,35
+Volkswagen Sedan V2,Volkswagen,Sedan,NMC,78.4,534,35126,68456,2022,Germany,4.7,46
+Volkswagen Sedan V2,Volkswagen,Sedan,NMC,78.4,557,35126,80012,2023,Germany,4.7,41
+Volkswagen Sedan V2,Volkswagen,Sedan,NMC,78.4,537,35126,111912,2024,Germany,4.7,52
+Volkswagen Sedan V2,Volkswagen,Sedan,NMC,78.4,582,35126,134948,2025,Germany,4.7,21
+Volkswagen Sedan V3,Volkswagen,Sedan,LFP,53.5,351,33005,65454,2021,Germany,4.4,19
+Volkswagen Sedan V3,Volkswagen,Sedan,LFP,53.5,330,33005,73716,2022,Germany,4.4,26
+Volkswagen Sedan V3,Volkswagen,Sedan,LFP,53.5,356,33005,86290,2023,Germany,4.4,71
+Volkswagen Sedan V3,Volkswagen,Sedan,LFP,53.5,355,33005,105342,2024,Germany,4.4,31
+Volkswagen Sedan V3,Volkswagen,Sedan,LFP,53.5,356,33005,129610,2025,Germany,4.4,67
+Volkswagen SUV V1,Volkswagen,SUV,LFP,103.0,550,18371,45044,2021,Germany,4.9,25
+Volkswagen SUV V1,Volkswagen,SUV,LFP,103.0,557,18371,43262,2022,Germany,4.9,18
+Volkswagen SUV V1,Volkswagen,SUV,LFP,103.0,540,18371,66858,2023,Germany,4.9,55
+Volkswagen SUV V1,Volkswagen,SUV,LFP,103.0,538,18371,67734,2024,Germany,4.9,21
+Volkswagen SUV V1,Volkswagen,SUV,LFP,103.0,528,18371,89415,2025,Germany,4.9,25
+Volkswagen SUV V2,Volkswagen,SUV,NMC,73.3,419,65453,74767,2021,Germany,4.1,64
+Volkswagen SUV V2,Volkswagen,SUV,NMC,73.3,443,65453,97878,2022,Germany,4.1,51
+Volkswagen SUV V2,Volkswagen,SUV,NMC,73.3,422,65453,112194,2023,Germany,4.1,19
+Volkswagen SUV V2,Volkswagen,SUV,NMC,73.3,412,65453,130406,2024,Germany,4.1,43
+Volkswagen SUV V2,Volkswagen,SUV,NMC,73.3,428,65453,141274,2025,Germany,4.1,63
+Volkswagen SUV V3,Volkswagen,SUV,Sodium-Ion,45.1,210,28589,49104,2021,Germany,3.5,53
+Volkswagen SUV V3,Volkswagen,SUV,Sodium-Ion,45.1,219,28589,55549,2022,Germany,3.5,56
+Volkswagen SUV V3,Volkswagen,SUV,Sodium-Ion,45.1,215,28589,69305,2023,Germany,3.5,56
+Volkswagen SUV V3,Volkswagen,SUV,Sodium-Ion,45.1,213,28589,93282,2024,Germany,3.5,25
+Volkswagen SUV V3,Volkswagen,SUV,Sodium-Ion,45.1,222,28589,109342,2025,Germany,3.5,67
+Ola Electric Two-Wheeler V1,Ola Electric,Two-Wheeler,NMC,5.5,209,2661,134168,2021,India,4.0,64
+Ola Electric Two-Wheeler V1,Ola Electric,Two-Wheeler,NMC,5.5,194,2661,165105,2022,India,4.0,60
+Ola Electric Two-Wheeler V1,Ola Electric,Two-Wheeler,NMC,5.5,197,2661,233978,2023,India,4.0,61
+Ola Electric Two-Wheeler V1,Ola Electric,Two-Wheeler,NMC,5.5,211,2661,218634,2024,India,4.0,71
+Ola Electric Two-Wheeler V1,Ola Electric,Two-Wheeler,NMC,5.5,194,2661,300275,2025,India,4.0,65
+Ola Electric Two-Wheeler V2,Ola Electric,Two-Wheeler,NMC,5.2,189,1145,193211,2021,India,4.4,66
+Ola Electric Two-Wheeler V2,Ola Electric,Two-Wheeler,NMC,5.2,190,1145,238403,2022,India,4.4,21
+Ola Electric Two-Wheeler V2,Ola Electric,Two-Wheeler,NMC,5.2,200,1145,266381,2023,India,4.4,40
+Ola Electric Two-Wheeler V2,Ola Electric,Two-Wheeler,NMC,5.2,184,1145,316183,2024,India,4.4,27
+Ola Electric Two-Wheeler V2,Ola Electric,Two-Wheeler,NMC,5.2,194,1145,353047,2025,India,4.4,24
+Ola Electric Two-Wheeler V3,Ola Electric,Two-Wheeler,LFP,4.2,144,1370,106267,2021,India,4.6,70
+Ola Electric Two-Wheeler V3,Ola Electric,Two-Wheeler,LFP,4.2,141,1370,119447,2022,India,4.6,53
+Ola Electric Two-Wheeler V3,Ola Electric,Two-Wheeler,LFP,4.2,133,1370,156280,2023,India,4.6,71
+Ola Electric Two-Wheeler V3,Ola Electric,Two-Wheeler,LFP,4.2,142,1370,145047,2024,India,4.6,35
+Ola Electric Two-Wheeler V3,Ola Electric,Two-Wheeler,LFP,4.2,142,1370,194270,2025,India,4.6,39
+Volvo SUV V1,Volvo,SUV,LFP,52.7,287,36776,90442,2021,China,3.5,23
+Volvo SUV V1,Volvo,SUV,LFP,52.7,287,36776,88398,2022,China,3.5,44
+Volvo SUV V1,Volvo,SUV,LFP,52.7,279,36776,105803,2023,China,3.5,37
+Volvo SUV V1,Volvo,SUV,LFP,52.7,287,36776,155814,2024,China,3.5,54
+Volvo SUV V1,Volvo,SUV,LFP,52.7,283,36776,195701,2025,China,3.5,27
+Volvo SUV V2,Volvo,SUV,LFP,83.2,442,28693,39958,2021,China,4.4,35
+Volvo SUV V2,Volvo,SUV,LFP,83.2,430,28693,49795,2022,China,4.4,40
+Volvo SUV V2,Volvo,SUV,LFP,83.2,440,28693,56590,2023,China,4.4,61
+Volvo SUV V2,Volvo,SUV,LFP,83.2,447,28693,74438,2024,China,4.4,37
+Volvo SUV V2,Volvo,SUV,LFP,83.2,423,28693,87256,2025,China,4.4,56
+Volvo SUV V3,Volvo,SUV,LFP,54.3,283,45686,93542,2021,Sweden,4.5,49
+Volvo SUV V3,Volvo,SUV,LFP,54.3,296,45686,116274,2022,Sweden,4.5,42
+Volvo SUV V3,Volvo,SUV,LFP,54.3,290,45686,144419,2023,Sweden,4.5,53
+Volvo SUV V3,Volvo,SUV,LFP,54.3,299,45686,209324,2024,Sweden,4.5,22
+Volvo SUV V3,Volvo,SUV,LFP,54.3,286,45686,250874,2025,Sweden,4.5,45
+Volvo Bus V1,Volvo,Bus,LFP,430.3,417,344133,2397,2021,China,4.3,25
+Volvo Bus V1,Volvo,Bus,LFP,430.3,405,344133,3418,2022,China,4.3,28
+Volvo Bus V1,Volvo,Bus,LFP,430.3,421,344133,3788,2023,China,4.3,71
+Volvo Bus V1,Volvo,Bus,LFP,430.3,417,344133,4278,2024,China,4.3,45
+Volvo Bus V1,Volvo,Bus,LFP,430.3,423,344133,5026,2025,China,4.3,55
+Volvo Bus V2,Volvo,Bus,NMC,219.7,237,342673,2753,2021,China,3.7,58
+Volvo Bus V2,Volvo,Bus,NMC,219.7,222,342673,3859,2022,China,3.7,75
+Volvo Bus V2,Volvo,Bus,NMC,219.7,237,342673,4485,2023,China,3.7,70
+Volvo Bus V2,Volvo,Bus,NMC,219.7,234,342673,5122,2024,China,3.7,24
+Volvo Bus V2,Volvo,Bus,NMC,219.7,223,342673,6353,2025,China,3.7,56
+Volvo Bus V3,Volvo,Bus,LFP,389.8,373,219506,845,2021,China,4.1,61
+Volvo Bus V3,Volvo,Bus,LFP,389.8,386,219506,1026,2022,China,4.1,58
+Volvo Bus V3,Volvo,Bus,LFP,389.8,388,219506,1163,2023,China,4.1,58
+Volvo Bus V3,Volvo,Bus,LFP,389.8,364,219506,1471,2024,China,4.1,48
+Volvo Bus V3,Volvo,Bus,LFP,389.8,368,219506,1720,2025,China,4.1,35
+Volvo Truck V1,Volvo,Truck,NMC,308.4,279,99448,2905,2021,China,4.1,22
+Volvo Truck V1,Volvo,Truck,NMC,308.4,296,99448,3685,2022,China,4.1,23
+Volvo Truck V1,Volvo,Truck,NMC,308.4,295,99448,3941,2023,China,4.1,47
+Volvo Truck V1,Volvo,Truck,NMC,308.4,294,99448,5451,2024,China,4.1,65
+Volvo Truck V1,Volvo,Truck,NMC,308.4,303,99448,5765,2025,China,4.1,69
+Volvo Truck V2,Volvo,Truck,NMC,234.7,221,238598,4369,2021,Sweden,4.8,71
+Volvo Truck V2,Volvo,Truck,NMC,234.7,218,238598,5189,2022,Sweden,4.8,50
+Volvo Truck V2,Volvo,Truck,NMC,234.7,225,238598,5125,2023,Sweden,4.8,63
+Volvo Truck V2,Volvo,Truck,NMC,234.7,220,238598,7124,2024,Sweden,4.8,51
+Volvo Truck V2,Volvo,Truck,NMC,234.7,224,238598,8491,2025,Sweden,4.8,36
+Volvo Truck V3,Volvo,Truck,LFP,498.5,432,257968,4346,2021,Sweden,4.6,24
+Volvo Truck V3,Volvo,Truck,LFP,498.5,429,257968,5889,2022,Sweden,4.6,34
+Volvo Truck V3,Volvo,Truck,LFP,498.5,436,257968,7787,2023,Sweden,4.6,56
+Volvo Truck V3,Volvo,Truck,LFP,498.5,442,257968,8620,2024,Sweden,4.6,55
+Volvo Truck V3,Volvo,Truck,LFP,498.5,433,257968,12454,2025,Sweden,4.6,37
