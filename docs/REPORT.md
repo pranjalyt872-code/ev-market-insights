@@ -21,11 +21,11 @@ See `tableau/GUIDE.md`: 8 charts, 1 dashboard, 5 story scenes.
 | Item | Value |
 |---|---|
 | Rows loaded in DB | 360 |
-| Data filters (planned) | 4 |
-| Calculated fields (planned) | 4 |
-| Visualizations (planned) | 8 |
+| Data filters | 1 |
+| Calculated fields | 4 |
+| Visualizations | 8 |
 
-Update the planned values after building in Tableau.
+ 
 
 ## 6. Web integration
 Flask app (`app.py`) with Overview, Dashboard and Story pages; Tableau Public views are embedded by iframe.
