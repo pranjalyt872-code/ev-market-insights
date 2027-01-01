@@ -5,8 +5,8 @@ from flask import Flask, render_template
 app = Flask(__name__)
 
 # Paste your Tableau Public share links here.
-DASHBOARD_URL = os.getenv("DASHBOARD_URL", "")
-STORY_URL = os.getenv("STORY_URL", "")
+DASHBOARD_URL = os.getenv("DASHBOARD_URL", "https://public.tableau.com/views/EVMarketInsights_17987091311630/EVDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link")
+STORY_URL = os.getenv("STORY_URL", "https://public.tableau.com/views/EVMarketInsights_17987091311630/EVStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link")
 
 
 def embed(url):
