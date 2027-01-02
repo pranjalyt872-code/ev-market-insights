@@ -19,11 +19,11 @@ If your course requires a live DB connection, ask your evaluator whether the CSV
 | KPIs | units_sold, Total Revenue, AVG rating as text | Cards |
 | Sales trend | year x SUM(units_sold) | Line |
 | Sales by category | category x SUM(units_sold) | Bar |
-| Market share | manufacturer colour, Market Share angle | Pie |
+| Market share | manufacturer colour, Market Share angle | Pie (filter to Top 10 manufacturers) |
 | Battery adoption | year x units_sold, battery_type colour | Stacked bar |
 | Range vs price | AVG(price_usd) x AVG(range_km), model detail, category colour | Scatter |
 | Manufacturing map | country (role: Country), SUM(units_sold) | Map |
-| Ratings | manufacturer x category, AVG(customer_rating) | Heat map |
+| Ratings | manufacturer x category, AVG(customer_rating) | Heat map (Top 10 manufacturers) |
 
 ## Dashboard
 New Dashboard > Size: Automatic. Add KPIs on top, then the charts.

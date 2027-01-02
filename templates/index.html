@@ -15,7 +15,7 @@
     <h1>{{ title }}</h1>
     {% if title == "Overview" %}
       <p>Analysis of electric vehicle sales, batteries, driving range, manufacturers and customer ratings.</p>
-      <p>Note: the data is synthetic sample data for learning, not real market figures.</p>
+      <p>Data source: dataset provided by the project mentor.</p>
     {% elif url %}
       <iframe src="{{ url }}" title="Tableau {{ title }}" allowfullscreen></iframe>
     {% else %}
